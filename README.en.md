@@ -111,6 +111,10 @@ The code uses Portuguese names. These are the ones you will meet:
 
 What is different here: you ask Claude directly, with no bot or server of your own, and the PC shuts down without a custom agent.
 
+## Contribute
+
+Did it work on another device, or fail? Tell us in an [issue](https://github.com/PartsPants/ligar-pc-com-claude/issues/new/choose). See also [how to contribute](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md). Security problems follow the [security policy](SECURITY.md), never a public issue.
+
 ## License
 
 [MIT](LICENSE). Built with help from Claude. Use at your own risk.

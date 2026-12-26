@@ -99,6 +99,10 @@ Uma tentativa anterior usava um programa em PowerShell no PC, que consultava a f
 
 A diferença daqui é pedir direto ao Claude, sem bot nem servidor próprio, e desligar sem instalar um agente no PC.
 
+## Contribua
+
+Funcionou em outro aparelho, ou não funcionou? Conte em uma [issue](https://github.com/PartsPants/ligar-pc-com-claude/issues/new/choose). Veja também [como contribuir](CONTRIBUTING.md) e o [código de conduta](CODE_OF_CONDUCT.md). Falhas de segurança seguem a [política de segurança](SECURITY.md), nunca uma issue pública.
+
 ## Licença
 
 [MIT](LICENSE). Feito com ajuda do Claude. Use por sua conta e risco.

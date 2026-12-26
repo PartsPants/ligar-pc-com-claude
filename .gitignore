@@ -1,0 +1,11 @@
+# Nada disso pode ir para o repositorio
+config.json
+1-registrar.sql
+2-configurar-pc.ps1
+/celular/desligar*
+/celular/hibernar*
+/celular/cancelar*
+*.pub
+*.key
+.env
+__pycache__/

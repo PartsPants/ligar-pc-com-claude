@@ -1,0 +1,17 @@
+name: Funcionou aqui / Works for me
+description: Conte em quais aparelhos funcionou / Tell us which devices it worked on
+body:
+  - type: textarea
+    id: aparelhos
+    attributes:
+      label: Aparelhos / Devices
+      placeholder: |
+        Placa-mãe / Motherboard:
+        Windows:
+        Celular e Android / Phone and Android:
+    validations:
+      required: true
+  - type: textarea
+    id: ajustes
+    attributes:
+      label: Precisou mudar algo? / Did you have to change anything?

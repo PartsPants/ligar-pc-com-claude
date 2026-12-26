@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Falha de segurança / Security vulnerability
+    url: https://github.com/PartsPants/ligar-pc-com-claude/security/policy
+    about: Relate em particular, não em uma issue. / Report it privately, not in an issue.

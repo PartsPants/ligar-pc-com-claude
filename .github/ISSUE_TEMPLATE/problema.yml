@@ -1,0 +1,45 @@
+name: Problema / Problem
+description: Algo não funcionou / Something did not work
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Não cole chaves aqui / Do not paste keys here:** `config.json`, arquivos de / files from `~/energia`, `secret`, `service_role`.
+  - type: dropdown
+    id: etapa
+    attributes:
+      label: Onde parou? / Where did it fail?
+      options:
+        - Instalação no celular / Phone setup
+        - Supabase
+        - Configuração do PC / PC setup
+        - Ligar / Turning on
+        - Desligar / Turning off
+        - Celular fora do ar / Phone offline
+        - Outro / Other
+    validations:
+      required: true
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: O que aconteceu? / What happened?
+      description: Inclua a mensagem de erro, sem chaves. / Include the error message, without keys.
+    validations:
+      required: true
+  - type: textarea
+    id: aparelhos
+    attributes:
+      label: Aparelhos / Devices
+      placeholder: |
+        Placa-mãe / Motherboard:
+        Windows:
+        Celular e Android / Phone and Android:
+    validations:
+      required: true
+  - type: checkboxes
+    id: segredos
+    attributes:
+      label: Segredos / Secrets
+      options:
+        - label: Conferi que não há chaves nem dados pessoais no texto e nas imagens. / I checked that there are no keys or personal data in the text and images.
+          required: true
